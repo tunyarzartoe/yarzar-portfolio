@@ -150,8 +150,8 @@ export const personalData = [
     type: "Education",
     info: [
       {
-        title: "東京IT&プログラミング＆会計専門学校 (Tokyo IT Programming College)",
-        year: "2026 - Present",
+        title: "東京ITプログラミング＆会計専門学校 ITビジネス学科",
+        year: "2026 - 2028 (卒業見込み)",
         logo: TOKYO_IT,
       },
       {
@@ -418,8 +418,8 @@ export const educationData = [
     schoolJapanese: "東京ITプログラミング＆会計専門学校",
     location: "Tokyo, Japan (東京都)",
     degree: "Specialized Training College Diploma in IT",
-    degreeJapanese: "情報処理・ITプログラミング専攻",
-    period: "Apr 2026 – Present",
+    degreeJapanese: "ITビジネス学科（2028年3月 卒業見込み）",
+    period: "Apr 2026 – Mar 2028",
     status: "Currently Enrolled",
     current: true,
     logo: TOKYO_IT,

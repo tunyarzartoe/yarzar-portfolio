@@ -507,7 +507,7 @@ const CredentialsPage = () => {
                   <div className="text-xs font-semibold text-blue-600 dark:text-blue-400 uppercase mb-1">在留資格 & 所在地</div>
                   <div className="text-lg font-bold text-slate-900 dark:text-white">東京都江東区大島（東大島駅）</div>
                   <div className="text-xs text-slate-500 dark:text-slate-400 mt-1 leading-relaxed">
-                    • 在留資格：留学（東京ITプログラミング＆会計専門学校）<br />
+                    • 在留資格：留学（東京ITプログラミング＆会計専門学校 ITビジネス学科 2028年3月卒業見込み）<br />
                     • 最寄り駅：都営新宿線 東大島駅（23区内・都内全域通勤可能）<br />
                     • 就労形態：正社員就職（新卒・中途）／インターン
                   </div>
