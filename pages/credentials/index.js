@@ -495,10 +495,12 @@ const CredentialsPage = () => {
               {/* Quick Summary Card */}
               <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
                 <div className="p-5 rounded-2xl bg-white/80 dark:bg-slate-900/80 border border-slate-200/80 dark:border-slate-800/80 shadow-sm">
-                  <div className="text-xs font-semibold text-secondary uppercase mb-1">語学力 (Languages)</div>
-                  <div className="text-lg font-bold text-slate-900 dark:text-white">JLPT N2 合格</div>
+                  <div className="text-xs font-semibold text-secondary uppercase mb-1">資格・語学力 (Certifications & Languages)</div>
+                  <div className="text-lg font-bold text-slate-900 dark:text-white">JLPT N2 • Java 3級 合格</div>
                   <div className="text-xs text-slate-500 dark:text-slate-400 mt-1 leading-relaxed">
-                    • 日本語：ビジネス会話・日常会話・技術仕様書の理解可能<br />
+                    • 開発資格：Java™プログラミング能力認定試験 3級（2026.11）<br />
+                    • AI資格：Gemini 認定学生（Google Cloud / 2026.09）<br />
+                    • 日本語：JLPT N2 合格（ビジネス会話・仕様書読解可能）<br />
                     • 英語：技術ドキュメント読解・簡単な読み書き<br />
                     • ミャンマー語：母語
                   </div>

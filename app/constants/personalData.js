@@ -176,6 +176,11 @@ export const personalData = [
     type: "Certifications",
     info: [
       {
+        title: "Java™プログラミング能力認定試験 ３級 (Certify Java Level 3)",
+        year: "2026.11",
+        logo: DF,
+      },
+      {
         title: "Gemini 認定学生 (Google Cloud / Gemini Certified Student)",
         year: "2026.09",
         logo: DF,
@@ -205,6 +210,23 @@ export const personalData = [
 ];
 
 export const certificationsData = [
+  {
+    id: "java-programming-level-3",
+    title: "Java™ Programming Proficiency Test Level 3",
+    japaneseTitle: "Java™プログラミング能力認定試験 ３級",
+    issuer: "Certify Information Processing Proficiency Accreditation Committee (サーティファイ情報処理能力認定委員会)",
+    issuerShort: "Certify / サーティファイ",
+    date: "Nov 2026",
+    category: "Software Engineering",
+    badge: "Java Certified",
+    status: "Certified",
+    score: "Passed (合格)",
+    description: "Official domestic certification in Japan measuring practical Java programming proficiency, object-oriented concepts, fundamental algorithms, and clean structured software design.",
+    skills: ["Java Core", "Object-Oriented Programming (OOP)", "Algorithms", "Data Structures", "Exception Handling"],
+    credentialId: "証第261117T00018号",
+    verificationUrl: "/java3_certificate.pdf",
+    featured: true,
+  },
   {
     id: "gemini-cert",
     title: "Gemini Certified Student (Google Cloud / Gemini API)",

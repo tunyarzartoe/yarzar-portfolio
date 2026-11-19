@@ -112,7 +112,7 @@ const QUICK_FACTS = [
   { icon: <HiBriefcase />, label: "Experience", value: "3+ Years Commercial" },
   { icon: <HiAcademicCap />, label: "Education", value: "東京ITプログラミング＆会計専門学校" },
   { icon: <HiLanguage />, label: "Japanese", value: "JLPT N2 Certified" },
-  { icon: <HiCheckBadge />, label: "Status", value: "Open to Opportunities" },
+  { icon: <HiCheckBadge />, label: "Certifications", value: "Java 3級 • Gemini 認定" },
   { icon: <HiGlobeAlt />, label: "Languages", value: "JP · EN · Burmese" },
 ];
 
