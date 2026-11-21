@@ -625,10 +625,10 @@ const CredentialsPage = () => {
                       私の強みは、<strong className="text-slate-900 dark:text-white">「実務経験3年に裏打ちされたフルスタックWeb開発力」</strong>と、<strong className="text-slate-900 dark:text-white">「課題に対して自ら調査し最後まで完遂する自走力」</strong>です。
                     </p>
                     <p>
-                      これまでに商用Web開発企業（Kumo Solutions）やIoT・エネルギー可視化企業（Evercomm Singapore）での実務に従事し、Reactを用いた再利用可能なコンポーネント設計、RESTful API統合、リアルタイムデータ連携などを担当いたしました。また個人開発でも、求職者・企業をつなぐ求人ポータル「J4U」、SNSアプリ、AI炭素排出量計算アプリなどを要件定義からデプロイまで一貫して制作しています。
+                      これまでに商用Web開発企業（Kumo Solutions）にて、Evercomm SingaporeやCO2 Connect関連プロジェクトの実務に従事し、React.jsによる再利用可能なコンポーネント設計、Node.jsバックエンド開発、Reduxによる状態管理、MongoDBデータ管理、リアルタイム可視化などを担当いたしました。また個人開発でも、Gemini APIを活用した「CO2 AIアプリ」、ReactとMobXによる「Burmese Recipe App」、日本語学習支援アプリ「Japanese Study Guide」などを企画からデプロイまで自走して開発しています。
                     </p>
                     <p>
-                      さらに、日本での長期就労を見据えて<strong className="text-slate-900 dark:text-white">JLPT N2</strong>を取得。日本語での技術仕様書読解やコードレビューはもちろん、日本の職場文化である「報連相（報告・連絡・相談）」を誠実に実践し、チームに貢献いたします。
+                      さらに、国内IT認定である<strong className="text-slate-900 dark:text-white">Java™プログラミング能力認定試験 3級</strong>、<strong className="text-slate-900 dark:text-white">Gemini 認定学生</strong>、そして語学力として<strong className="text-slate-900 dark:text-white">JLPT N2</strong>を取得。分からない課題に直面しても公式ドキュメントから自発的に調査・解決する自走力と、日本の職場文化である「報連相（報告・連絡・相談）」を大切にし、チームとプロダクトの成長に貢献いたします。
                     </p>
                   </div>
                 </div>
