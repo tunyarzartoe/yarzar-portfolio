@@ -12,6 +12,7 @@ import {
   AiOutlineLink,
 } from "react-icons/ai";
 import Link from "next/link";
+import { getRepoDescription } from "@/app/constants/repoDescriptions";
 
 const GITHUB_USERNAME = "tunyarzartoe";
 const GITHUB_PROFILE = `https://github.com/${GITHUB_USERNAME}`;
@@ -620,6 +621,11 @@ const RepoCard = ({ repo, isDark }) => {
     LANG_COLORS[repo.language] ||
     LANG_COLORS.default;
   const theme = getThemeClasses(isDark);
+  const description = getRepoDescription(
+    repo.repo,
+    repo.language,
+    repo.description
+  );
 
   return (
     <Link
@@ -641,8 +647,7 @@ const RepoCard = ({ repo, isDark }) => {
       </div>
 
       <p className={`mb-4 line-clamp-2 min-h-[38px] text-xs leading-relaxed ${theme.secondary}`}>
-        {repo.description ||
-          "No description provided."}
+        {description}
       </p>
 
       <div className={`flex items-center gap-4 text-[11px] ${theme.secondary}`}>

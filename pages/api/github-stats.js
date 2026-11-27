@@ -1,4 +1,6 @@
 
+import { getRepoDescription } from "@/app/constants/repoDescriptions";
+
 const GITHUB_USERNAME = "tunyarzartoe";
 const GITHUB_GRAPHQL_URL = "https://api.github.com/graphql";
 
@@ -170,7 +172,11 @@ export default async function handler(req, res) {
         )
         .map((repo) => ({
           repo: repo.name,
-          description: repo.description,
+          description: getRepoDescription(
+            repo.name,
+            repo.primaryLanguage?.name,
+            repo.description
+          ),
           link: repo.url,
           stars: repo.stargazerCount ?? 0,
           forks: repo.forkCount ?? 0,
@@ -183,7 +189,11 @@ export default async function handler(req, res) {
         ?.filter(Boolean)
         .map((repo) => ({
           repo: repo.name,
-          description: repo.description,
+          description: getRepoDescription(
+            repo.name,
+            repo.primaryLanguage?.name,
+            repo.description
+          ),
           link: repo.url,
           stars: repo.stargazerCount ?? 0,
           forks: repo.forkCount ?? 0,
