@@ -12,6 +12,7 @@ import {
   AiOutlineLink,
 } from "react-icons/ai";
 import Link from "next/link";
+import Image from "next/image";
 import { getRepoDescription } from "@/app/constants/repoDescriptions";
 
 const GITHUB_USERNAME = "tunyarzartoe";
@@ -760,8 +761,10 @@ const GitHubStats = () => {
     };
   }, []);
 
-  const contributions =
-    data?.contrib?.contributions || [];
+  const contributions = useMemo(
+    () => data?.contrib?.contributions || [],
+    [data]
+  );
 
   const stats = useMemo(
     () => calculateStats(contributions),
@@ -769,26 +772,8 @@ const GitHubStats = () => {
   );
 
   return (
-    <section className="padding-container max-container mb-16 lg:mb-8">
-      <motion.div
-        initial={{
-          opacity: 0,
-          y: 24,
-        }}
-        whileInView={{
-          opacity: 1,
-          y: 0,
-        }}
-        viewport={{
-          once: true,
-          margin: "-80px",
-        }}
-        transition={{
-          duration: 0.55,
-          ease: "easeOut",
-        }}
-      >
-        <div className={`overflow-hidden rounded-2xl border shadow-2xl ${theme.shell}`}>
+    <section className="mb-8">
+      <div className={`overflow-hidden rounded-xl border ${theme.shell}`}>
           {loading ? (
             <div className="p-5 md:p-7">
               <LoadingSkeleton isDark={isDark} />
@@ -799,9 +784,12 @@ const GitHubStats = () => {
                 <div className="flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
                   <div className="flex items-center gap-4">
                     {data.avatar && (
-                      <img
+                      <Image
                         src={data.avatar}
                         alt={data.name || data.username}
+                        width={56}
+                        height={56}
+                        unoptimized
                         className="h-14 w-14 rounded-full border border-[#30363d]"
                       />
                     )}
@@ -1016,7 +1004,6 @@ const GitHubStats = () => {
             </div>
           )}
         </div>
-      </motion.div>
     </section>
   );
 };

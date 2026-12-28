@@ -9,8 +9,6 @@ import {
   FaReact,
 } from "react-icons/fa";
 import {
-  SiAdobephotoshop,
-  SiAdobexd,
   SiDotnet,
   SiFirebase,
   SiFramer,
@@ -21,38 +19,25 @@ import {
   SiNodedotjs,
   SiPython,
   SiSpringboot,
+  SiTailwindcss,
+  SiTypescript,
 } from "react-icons/si";
 import KUMO from "../../public/logos/kumo_logo.jpeg";
 import HM from "../../public/logos/hm_logo.jpeg";
 import EC from "../../public/logos/es_logo.jpeg";
 import TU from "../../public/logos/tu_logo.png";
 import DF from "../../public/logos/default-logo-img.jpg";
-// import DF from "../../public/logos/default-logo-img.png";
-
-import P1 from "../../public/works/project-weather-app.png";
-import P2 from "../../public/works/project-calculator-app.png";
-import P3 from "../../public/works/project-shopping-cart.png";
-import P4 from "../../public/works/project-counter-app.png";
 import P5 from "../../public/works/project-social-app.png";
-import POS1 from "../../public/works/project-weather-app.png";
-import POS2 from "../../public/works/pos2.jpeg";
-import POS3 from "../../public/works/pos3.jpeg";
 
-// Use public paths for project media so they load consistently in the UI.
-const PR = "/works/project-burmese-recipe.svg";
-const AI_CARBON = "/works/project-ai-carbon-calculator.png";
-// import profileImage from "@/public/new_profile.png";
 import AI_CARBON_LOGO from "@/public/logos/ai-carbon-logo.png";
 import RECIPE_LOGO from "@/public/logos/recipe-logo.svg";
 import J4U_LOGO from "@/public/logos/j4u-logo.svg";
-import WEATHER_LOGO from "@/public/logos/weather-logo.svg";
 import SOCIAL_LOGO from "@/public/logos/social-logo.svg";
 import JAPANESE_STUDY_LOGO from "@/public/logos/japanese-study-logo.svg";
 import MAC_PORTFOLIO_LOGO from "@/public/logos/mac-portfolio-logo.svg";
 import YSK from "@/public/logos/ysk_logo.jpg";
 import TOKYO_ASAHI from "@/public/logos/tokyo-asahi-academy-logo.svg";
 import TOKYO_IT from "@/public/logos/tokyo-itkaikei-logo.svg";
-// import YSK from "../../public/logos/ysk_logo.jpeg";
 
 export const personalData = [
   {
@@ -60,63 +45,36 @@ export const personalData = [
     type: "expertise",
     info: [
       {
-        title: "Web Development",
+        title: "Frontend Development",
         icons: [
-          { icon: <FaHtml5 style={{ fontSize: "35px", color: "#E44D26" }} /> },
-          { icon: <FaCss3 style={{ fontSize: "35px", color: "#264de4" }} /> },
-          { icon: <FaReact style={{ fontSize: "35px", color: "#61DAFB" }} /> },
-          { icon: <FaJs style={{ fontSize: "35px", color: "#F0DB4F" }} /> },
-          {
-            icon: (
-              <SiNextdotjs style={{ fontSize: "35px", color: "#2d2d2d" }} />
-            ),
-          },
-          { icon: <SiFramer style={{ fontSize: "35px", color: "#0055FF" }} /> },
+          { icon: <FaHtml5 style={{ fontSize: "30px", color: "#E44D26" }} /> },
+          { icon: <FaCss3 style={{ fontSize: "30px", color: "#264de4" }} /> },
+          { icon: <FaJs style={{ fontSize: "30px", color: "#F0DB4F" }} /> },
+          { icon: <SiTypescript style={{ fontSize: "30px", color: "#3178C6" }} /> },
+          { icon: <FaReact style={{ fontSize: "30px", color: "#61DAFB" }} /> },
+          { icon: <SiNextdotjs style={{ fontSize: "30px" }} className="text-slate-900 dark:text-white" /> },
+          { icon: <SiTailwindcss style={{ fontSize: "30px", color: "#38BDF8" }} /> },
+          { icon: <SiFramer style={{ fontSize: "30px", color: "#0055FF" }} /> },
         ],
       },
       {
         title: "Backend Development",
         icons: [
-          { icon: <FaJava style={{ fontSize: "35px", color: "#007396" }} /> },
-          {icon: <SiPython style={{ fontSize: "35px", color: "#306998" }} />},
-          { icon: <SiDotnet style={{ fontSize: "35px", color: "#512BD4" }} /> },
-          {
-            icon: (
-              <SiSpringboot style={{ fontSize: "35px", color: "#6DB33F" }} />
-            ),
-          },
-          {
-            icon: (
-              <SiNodedotjs style={{ fontSize: "35px", color: "#68A063" }} />
-            ),
-          },
+          { icon: <FaJava style={{ fontSize: "30px", color: "#007396" }} /> },
+          { icon: <SiSpringboot style={{ fontSize: "30px", color: "#6DB33F" }} /> },
+          { icon: <SiDotnet style={{ fontSize: "30px", color: "#512BD4" }} /> },
+          { icon: <SiNodedotjs style={{ fontSize: "30px", color: "#68A063" }} /> },
+          { icon: <SiPython style={{ fontSize: "30px", color: "#306998" }} /> },
         ],
       },
       {
         title: "Database",
         icons: [
-          { icon: <SiMysql style={{ fontSize: "35px", color: "#FF0000" }} /> },
-          {
-            icon: <SiMongodb style={{ fontSize: "35px", color: "#00FF00" }} />,
-          },
-          {
-            icon: <SiFirebase style={{ fontSize: "35px", color: "#0000FF" }} />,
-          },
+          { icon: <SiMysql style={{ fontSize: "30px", color: "#4479A1" }} /> },
+          { icon: <SiMongodb style={{ fontSize: "30px", color: "#47A248" }} /> },
+          { icon: <SiFirebase style={{ fontSize: "30px", color: "#FFCA28" }} /> },
         ],
       },
-      // {
-      //   title: "UI/UX Design",
-      //   icons: [
-      //     { icon: <FaFigma style={{ fontSize: "35px", color: "#F24E1E" }} /> },
-      //     {
-      //       icon: (
-      //         <SiAdobephotoshop
-      //           style={{ fontSize: "35px", color: "#31A8FF" }}
-      //         />
-      //       ),
-      //     },
-      //   ],
-      // },
     ],
   },
   {
@@ -124,24 +82,19 @@ export const personalData = [
     type: "experience",
     info: [
       {
-        title: "Junior Software Developer - KUMO SOLUTIONS Co. Ltd",
+        title: "Junior Software Developer - KUMO SOLUTIONS Co. Ltd (incl. Evercomm SG / CO2 Connect)",
         year: "2023.06 - 2024.09",
         logo: KUMO,
       },
       {
-        title: "Web Developer - Evercomm Singapore",
-        year: "2023 - 2024",
-        logo: EC,
+        title: "Java Web Development (OJT) - Host Myanmar Mandalay",
+        year: "2023.03 - 2023.06",
+        logo: HM,
       },
       {
-        title: "Technical Staff / IT - YSK Japanese Language School",
+        title: "Technical Staff (技術職員) - YSK Japanese Language School",
         year: "2022.07 - 2023.02",
         logo: YSK,
-      },
-      {
-        title: "Web Developer - Host Myanmar Mandalay",
-        year: "2022 - 2023",
-        logo: HM,
       },
     ],
   },
@@ -151,22 +104,27 @@ export const personalData = [
     info: [
       {
         title: "東京ITプログラミング＆会計専門学校 ITビジネス学科",
-        year: "2026 - 2028 (卒業見込み)",
+        year: "2026.04 - 2028.03 (卒業見込み)",
         logo: TOKYO_IT,
       },
       {
         title: "東京朝日アカデミー日本語学校 (Tokyo Asahi Academy)",
-        year: "2024 - 2026",
+        year: "2024.10 - 2026.03",
         logo: TOKYO_ASAHI,
       },
       {
-        title: "Host Myanmar Software Solutions Mandalay",
-        year: "2022 - 2023",
+        title: "Host Myanmar Software Solutions Mandalay (Java Web Development)",
+        year: "2022.10 - 2023.05",
         logo: HM,
       },
       {
+        title: "YSK Japanese Language School",
+        year: "2020.05 - 2022.06",
+        logo: YSK,
+      },
+      {
         title: "Mandalay Technological University (MTU)",
-        year: "2017 - 2020",
+        year: "2017.12 - 2020.04",
         logo: TU,
       },
     ],
@@ -181,29 +139,29 @@ export const personalData = [
         logo: DF,
       },
       {
-        title: "Gemini 認定学生 (Google Cloud / Gemini Certified Student)",
+        title: "Gemini 認定学生 (Google Gemini Certified Student)",
         year: "2026.09",
         logo: DF,
       },
       {
-        title: "JLPT N2 (Japanese-Language Proficiency Test N2 合格)",
+        title: "JLPT N2 (日本語能力試験 N2 合格)",
         year: "2025.12",
         logo: DF,
       },
       {
-        title: "JLPT N3 (Japanese-Language Proficiency Test N3 合格)",
+        title: "JLPT N3 (日本語能力試験 N3 合格)",
         year: "2024.07",
         logo: DF,
       },
       {
-        title: "JLPT N4 (Japanese-Language Proficiency Test N4 合格)",
-        year: "2022.12",
-        logo: DF,
-      },
-      {
-        title: "Java Web Development Professional Certificate - Host Myanmar",
+        title: "Java Web Development Course - Host Myanmar Mandalay",
         year: "2023.06",
         logo: HM,
+      },
+      {
+        title: "JLPT N4 (日本語能力試験 N4 合格)",
+        year: "2022.12",
+        logo: DF,
       },
     ],
   },
@@ -218,28 +176,30 @@ export const certificationsData = [
     issuerShort: "Certify / サーティファイ",
     date: "Nov 2026",
     category: "Software Engineering",
-    badge: "Java Certified",
+    badge: "Java Level 3",
     status: "Certified",
     score: "Passed (合格)",
-    description: "Official domestic certification in Japan measuring practical Java programming proficiency, object-oriented concepts, fundamental algorithms, and clean structured software design.",
-    skills: ["Java Core", "Object-Oriented Programming (OOP)", "Algorithms", "Data Structures", "Exception Handling"],
+    description:
+      "Japanese certification measuring practical Java programming fundamentals, object-oriented programming concepts, basic algorithms, and structured code writing.",
+    skills: ["Java", "Object-Oriented Programming", "Control Flow", "Exception Handling"],
     credentialId: "証第261117T00018号",
     verificationUrl: "/java3_certificate.pdf",
     featured: true,
   },
   {
     id: "gemini-cert",
-    title: "Gemini Certified Student (Google Cloud / Gemini API)",
+    title: "Gemini Certified Student",
     japaneseTitle: "Gemini 認定学生",
-    issuer: "Google / Gemini Student Certification",
+    issuer: "Google",
     issuerShort: "Google",
     date: "Sep 2026",
-    category: "AI & Cloud Engineering",
-    badge: "AI Specialist",
+    category: "AI & Development",
+    badge: "Gemini Certified",
     status: "Certified",
     score: "Certified",
-    description: "Official certification recognizing proficiency in Google Gemini AI APIs, prompt engineering, multi-modal integration, and generative AI application architecture.",
-    skills: ["Gemini API", "Generative AI", "Prompt Engineering", "Multi-modal AI", "REST APIs"],
+    description:
+      "Recognizes foundational knowledge of applying Google Gemini models and the Gemini API to practical application workflows.",
+    skills: ["Gemini API", "Prompt Design", "Web Integration"],
     credentialId: "GEMINI-STUDENT-202609",
     verificationUrl: "https://github.com/tunyarzartoe",
     featured: true,
@@ -251,12 +211,13 @@ export const certificationsData = [
     issuer: "Japan Educational Exchanges and Services / The Japan Foundation",
     issuerShort: "JEES / Japan Foundation",
     date: "Dec 2025",
-    category: "Language & Business",
-    badge: "Business Fluent",
+    category: "Language",
+    badge: "JLPT N2",
     status: "Certified",
     score: "Passed",
-    description: "Demonstrates high-level business Japanese fluency: ability to comprehend Japanese used in everyday situations, follow technical workplace discussions in Tokyo, and read specialized technical documentation.",
-    skills: ["Business Japanese", "Technical Translation", "Workplace Communication", "Reading Comprehension", "Kanji Proficiency"],
+    description:
+      "Everyday and workplace Japanese proficiency: capable of communicating in Japanese on the job, writing basic business emails, and reading technical documentation.",
+    skills: ["Workplace Japanese", "Business Emails", "Technical Reading", "Kanji"],
     credentialId: "JLPT-N2-202512",
     verificationUrl: "https://www.jlpt.jp/e/",
     featured: true,
@@ -269,14 +230,33 @@ export const certificationsData = [
     issuerShort: "JEES / Japan Foundation",
     date: "Jul 2024",
     category: "Language",
-    badge: "Conversational",
+    badge: "JLPT N3",
     status: "Certified",
     score: "Passed",
-    description: "Demonstrates intermediate Japanese proficiency: ability to understand spoken conversations at near-natural speed in daily life and follow cohesive written materials.",
-    skills: ["Daily Conversation", "Grammar & Vocabulary", "Listening Comprehension"],
+    description:
+      "Intermediate Japanese proficiency: reading and understanding everyday materials and following daily conversations.",
+    skills: ["Daily Conversation", "Grammar & Vocabulary", "Reading Comprehension"],
     credentialId: "JLPT-N3-202407",
     verificationUrl: "https://www.jlpt.jp/e/",
     featured: false,
+  },
+  {
+    id: "java-web-dev",
+    title: "Java Web Development Certificate",
+    japaneseTitle: "Java Web開発 修了認定",
+    issuer: "HOST MYANMAR Software Solutions (Mandalay)",
+    issuerShort: "HOST MYANMAR",
+    date: "Jun 2023",
+    category: "Software Engineering",
+    badge: "Java Web",
+    status: "Certified",
+    score: "Completed",
+    description:
+      "Practical training covering Java Core, Spring Boot, RESTful APIs, relational databases with MySQL, and OJT team development.",
+    skills: ["Java", "Spring Boot", "MySQL", "OOP", "MVC"],
+    credentialId: "HM-JAVA-202306",
+    verificationUrl: "https://github.com/tunyarzartoe",
+    featured: true,
   },
   {
     id: "jlpt-n4",
@@ -286,150 +266,101 @@ export const certificationsData = [
     issuerShort: "JEES / Japan Foundation",
     date: "Dec 2022",
     category: "Language",
-    badge: "Basic Japanese",
+    badge: "JLPT N4",
     status: "Certified",
     score: "Passed",
-    description: "Demonstrates foundational Japanese proficiency: ability to understand basic vocabulary, kanji, and daily conversations.",
+    description:
+      "Foundational Japanese proficiency: understanding basic vocabulary, kanji, and everyday conversations.",
     skills: ["Basic Japanese", "Hiragana & Katakana", "Basic Kanji"],
     credentialId: "JLPT-N4-202212",
     verificationUrl: "https://www.jlpt.jp/e/",
     featured: false,
   },
-  {
-    id: "java-web-dev",
-    title: "Java Web Development Professional Certification",
-    japaneseTitle: "Java Web開発 プロフェッショナル認定",
-    issuer: "HOST MYANMAR Software Solutions (Mandalay)",
-    issuerShort: "HOST MYANMAR",
-    date: "Jun 2023",
-    category: "Software Engineering",
-    badge: "Backend & Full Stack",
-    status: "Certified",
-    score: "Certified",
-    description: "Comprehensive enterprise engineering training covering Java Core, Spring Boot, RESTful API design, Object-Oriented Architecture, and MySQL database integration.",
-    skills: ["Java Core", "Spring Boot", "REST APIs", "MySQL", "OOP Architecture", "MVC Patterns"],
-    credentialId: "HM-JAVA-202306",
-    verificationUrl: "https://github.com/tunyarzartoe",
-    featured: true,
-  },
-  {
-    id: "modern-frontend-spec",
-    title: "Modern React & Next.js Full Stack Architecture",
-    japaneseTitle: "モダン React & Next.js フルスタック開発",
-    issuer: "Professional Engineering Portfolio & Verified Projects",
-    issuerShort: "Engineering Verification",
-    date: "2024",
-    category: "Web Development",
-    badge: "Frontend Architecture",
-    status: "Specialization",
-    score: "Advanced",
-    description: "Extensive hands-on implementation of responsive, accessible, high-performance web applications using React, Next.js, Tailwind CSS, TypeScript, and state management.",
-    skills: ["React.js", "Next.js", "Tailwind CSS", "TypeScript", "Redux", "API Integration"],
-    credentialId: "FE-REACT-NEXT-2024",
-    verificationUrl: "https://github.com/tunyarzartoe",
-    featured: true,
-  },
 ];
 
 export const experienceData = [
   {
-    id: "dotnet-github-projects",
-    role: "C# / .NET Backend Developer (Self-Learning Portfolio)",
-    roleJapanese: "C# / .NET バックエンド開発（自己学習ポートフォリオ）",
-    company: "GitHub Portfolio Projects",
-    companyJapanese: "GitHub ポートフォリオプロジェクト",
-    location: "Remote / Self-Driven",
-    period: "2024 – Present",
-    duration: "Ongoing",
-    type: "Portfolio / Learning",
-    logo: DF,
-    current: true,
-    description: "Built C# and .NET training projects based on my GitHub repositories, focusing on object-oriented programming, ASP.NET Core web APIs, and backend system design.",
-    highlights: [
-      "Developed .NET learning projects such as DotNetBasic and DotNetTrainingBatch4 to strengthen C# fundamentals, OOP, LINQ, and clean code practices.",
-      "Implemented student result management and API-based backend modules using ASP.NET Core, RESTful routes, and structured CRUD workflows.",
-      "Practiced enterprise-style backend patterns including layered application structure, repository/service logic, and database-driven application design."
-    ],
-    techStack: ["C#", ".NET Core", "ASP.NET Core", "REST APIs", "MVC", "Entity Framework", "GitHub"],
-  },
-  {
     id: "kumo",
-    role: "Junior Software Developer / Web Developer",
+    role: "Junior Software Developer",
     roleJapanese: "ジュニアソフトウェア開発者",
     company: "KUMO SOLUTIONS Co. Ltd",
-    companyJapanese: "クモソリューションズ株式会社",
-    location: "Myanmar / Remote",
+    companyJapanese: "クモソリューションズ株式会社（Evercomm Singapore / CO2 Connect 案件含む）",
+    location: "Mandalay, Myanmar",
     period: "Jun 2023 – Sep 2024",
     duration: "1 yr 4 mos",
     type: "Full-time",
     logo: KUMO,
     current: false,
-    description: "Developed and maintained client-facing web applications, building responsive component architectures and modernizing digital portals.",
+    description:
+      "Worked as a Junior Software Developer on web applications and client projects including Evercomm Singapore and CO2 Connect (CO2X).",
     highlights: [
-      "Engineered reusable UI components with React.js and JavaScript, cutting render times and standardizing design systems.",
-      "Collaborated with backend engineers to integrate RESTful endpoints, handle authentication flows, and optimize asynchronous data fetching.",
-      "Participated in Agile sprints, Git/GitHub version management, code reviews, and automated release testing."
+      "Built reusable frontend UI components and dashboards in React.js and JavaScript.",
+      "Handled Redux state management, MongoDB data operations, and RESTful API integration with backend services using Node.js.",
+      "Contributed to Evercomm Singapore IoT energy and carbon analytics dashboard interfaces and responsive layouts.",
+      "Collaborated using Git/GitHub in team code reviews and iterative sprints."
     ],
-    techStack: ["React.js", "JavaScript (ES6+)", "REST APIs", "Git", "Tailwind CSS", "HTML5/CSS3"],
+    techStack: ["React.js", "Redux", "JavaScript", "Node.js", "MongoDB", "REST APIs", "Git"],
   },
   {
-    id: "evercomm",
-    role: "Web Developer (Project Contract)",
-    roleJapanese: "Web デベロッパー",
-    company: "Evercomm Singapore",
-    companyJapanese: "Evercomm Singapore",
-    location: "Singapore / Remote",
-    period: "2023 – 2024",
-    duration: "1 yr",
-    type: "Contract",
-    logo: EC,
+    id: "host-myanmar-ojt",
+    role: "Java Web Development (OJT)",
+    roleJapanese: "Java Web 開発（OJT実務研修）",
+    company: "Host Myanmar Software Solutions",
+    companyJapanese: "Host Myanmar - Mandalay",
+    location: "Mandalay, Myanmar",
+    period: "Mar 2023 – Jun 2023",
+    duration: "4 mos",
+    type: "OJT",
+    logo: HM,
     current: false,
-    description: "Contributed to enterprise IoT and energy/carbon dashboard platforms for sustainable environmental management.",
+    description:
+      "Completed On-the-Job Training building web applications with Java, Spring Boot, and MySQL following formal coursework.",
     highlights: [
-      "Designed and implemented responsive data visualization modules showing energy consumption and carbon analytics.",
-      "Implemented state management and real-time data feeds for continuous equipment monitoring.",
-      "Ensured cross-browser compatibility and optimized mobile responsiveness across complex dashboards."
+      "Implemented server-side logic and CRUD endpoints using Java and Spring Boot.",
+      "Designed relational schemas and SQL queries in MySQL.",
+      "Built responsive frontend views using HTML, CSS, Bootstrap, and JavaScript."
     ],
-    techStack: ["React.js", "Data Visualization", "REST APIs", "JavaScript", "Tailwind CSS"],
+    techStack: ["Java", "Spring Boot", "MySQL", "JavaScript", "Bootstrap", "HTML/CSS"],
   },
   {
     id: "ysk",
-    role: "Technical Staff / IT Specialist",
-    roleJapanese: "技術職員 / ITスペシャリスト",
+    role: "Technical Staff",
+    roleJapanese: "技術職員",
     company: "YSK Japanese Language School",
     companyJapanese: "YSK 日本語学校",
-    location: "Myanmar",
+    location: "Mandalay, Myanmar",
     period: "Jul 2022 – Feb 2023",
     duration: "8 mos",
-    type: "Part-time",
+    type: "Staff",
     logo: YSK,
     current: false,
-    description: "Administered internal school systems, student learning portals, website content, and hardware network infrastructure.",
+    description:
+      "Supported school IT systems, student administrative tools, and day-to-day technical operations.",
     highlights: [
-      "Maintained internal student management portal and ensured high system uptime.",
-      "Provided frontline IT and software support to staff and students for digital course materials."
+      "Maintained school computers, network setup, and digital teaching materials.",
+      "Assisted staff and students with technical troubleshooting and internal web updates."
     ],
-    techStack: ["System Administration", "Web Support", "HTML/CSS", "IT Infrastructure"],
+    techStack: ["IT Support", "Web Maintenance", "HTML/CSS"],
   },
   {
-    id: "host-myanmar",
-    role: "Web Developer",
-    roleJapanese: "Web デベロッパー",
-    company: "Host Myanmar Software Solutions",
-    companyJapanese: "Host Myanmar Software Solutions Mandalay",
-    location: "Mandalay, Myanmar",
-    period: "2022 – 2023",
-    duration: "1 yr",
-    type: "Full-time",
-    logo: HM,
-    current: false,
-    description: "Built commercial websites and internal inventory/business solutions for regional corporate clients.",
+    id: "self-driven-projects",
+    role: "Personal & Academic Software Projects (C# / .NET, React, Next.js)",
+    roleJapanese: "個人開発・専門学校制作（C# / .NET・Webアプリ）",
+    company: "GitHub & Tokyo IT College",
+    companyJapanese: "個人開発 / 東京ITプログラミング＆会計専門学校",
+    location: "Tokyo, Japan",
+    period: "2024 – Present",
+    duration: "Ongoing",
+    type: "Projects",
+    logo: DF,
+    current: true,
+    description:
+      "Continuing full-stack and backend practice in Tokyo alongside coursework, including ASP.NET Core APIs, PWA tools, and Japanese learning apps.",
     highlights: [
-      "Created dynamic web applications using Java backend architectures and responsive frontend templates.",
-      "Structured MySQL databases, wrote optimized queries, and created robust CRUD endpoints.",
-      "Collaborated directly with business stakeholders to translate operational requirements into functional code."
+      "Built C# / ASP.NET Core training and API repositories (DotNetBasic, DotNetTrainingBatch4, Batch4.Api.StudentResultManagementSystem) using Entity Framework and SQL Server/MySQL.",
+      "Developed Japanese Self-Study Guide (JLPT N5–N1 study app), CO2 Compass PWA (with Gemini API & Open-Meteo API), and 冷蔵庫会議 (Reizouko Kaigi)."
     ],
-    techStack: ["Java", "Spring Boot", "MySQL", "JavaScript", "Bootstrap", "HTML/CSS"],
+    techStack: ["C#", ".NET Core", "ASP.NET Core", "React", "Next.js", "Java", "SQL Server", "GitHub"],
   },
 ];
 
@@ -439,42 +370,45 @@ export const educationData = [
     school: "Tokyo IT Programming & Accounting College",
     schoolJapanese: "東京ITプログラミング＆会計専門学校",
     location: "Tokyo, Japan (東京都)",
-    degree: "Specialized Training College Diploma in IT",
+    degree: "IT Business Department",
     degreeJapanese: "ITビジネス学科（2028年3月 卒業見込み）",
     period: "Apr 2026 – Mar 2028",
-    status: "Currently Enrolled",
+    status: "Enrolled",
     current: true,
     logo: TOKYO_IT,
-    description: "Intensive professional training in software architecture, enterprise application development, cloud deployment, and system security in Tokyo.",
-    coursework: ["Advanced Web Systems", "Database Management", "System Architecture", "Software Engineering Best Practices"],
+    description:
+      "Studying software development, Java, Python, JavaScript, database systems, and business IT practices in Tokyo.",
+    coursework: ["Java", "Python", "JavaScript", "Web Systems", "Database Design"],
   },
   {
     id: "tokyo-asahi",
     school: "Tokyo Asahi Academy Japanese Language School",
     schoolJapanese: "東京朝日アカデミー日本語学校",
     location: "Tokyo, Japan (東京都)",
-    degree: "Advanced Japanese Language Diploma",
-    degreeJapanese: "日本語学校 卒業",
+    degree: "Japanese Language Course",
+    degreeJapanese: "日本語学科 卒業",
     period: "Oct 2024 – Mar 2026",
     status: "Graduated",
     current: false,
     logo: TOKYO_ASAHI,
-    description: "Completed comprehensive advanced Japanese curriculum up to JLPT N2 level, including professional business communication, technical reading, and workplace etiquette.",
-    coursework: ["Business Japanese", "JLPT Preparation", "Workplace Communication", "Japanese Business Etiquette"],
+    description:
+      "Completed Japanese language studies in Tokyo and passed JLPT N2 in December 2025.",
+    coursework: ["JLPT N2", "Business Japanese", "Reading & Writing", "Communication"],
   },
   {
     id: "host-myanmar-edu",
     school: "HOST MYANMAR Software Solutions",
-    schoolJapanese: "HOST MYANMAR ソフトウェア開発養成コース (Java Web Development)",
+    schoolJapanese: "HOST MYANMAR (Java Web Development)",
     location: "Mandalay, Myanmar",
-    degree: "Professional Java Web Development Certification",
-    degreeJapanese: "Java Web 開発 修了",
+    degree: "Java Web Development Course",
+    degreeJapanese: "Java Web開発コース 修了",
     period: "Oct 2022 – May 2023",
     status: "Completed",
     current: false,
     logo: HM,
-    description: "Specialized training in Java Enterprise Edition, Spring Boot, OOP design patterns, and relational database schema design.",
-    coursework: ["Java EE", "Spring Framework", "MySQL Schema Design", "REST APIs"],
+    description:
+      "Training in Java programming, Spring Boot web development, OOP principles, and MySQL database design.",
+    coursework: ["Java", "Spring Boot", "MySQL", "REST APIs"],
   },
   {
     id: "ysk-school",
@@ -487,126 +421,139 @@ export const educationData = [
     status: "Completed",
     current: false,
     logo: YSK,
-    description: "Foundational Japanese language and communication curriculum leading to JLPT qualifications.",
-    coursework: ["Japanese Grammar", "Kanji", "Conversation", "Reading Comprehension"],
+    description:
+      "Foundational Japanese grammar, kanji, reading, and listening studies leading to JLPT N4.",
+    coursework: ["Japanese Grammar", "Kanji", "Conversation", "Reading"],
   },
   {
     id: "mtu",
     school: "Mandalay Technological University (MTU)",
     schoolJapanese: "ミャンマー技術大学 (Mandalay Technological University)",
     location: "Mandalay, Myanmar",
-    degree: "Engineering & Technology Studies",
-    degreeJapanese: "工学・技術学部",
+    degree: "Engineering Studies",
+    degreeJapanese: "工学専攻（2020年4月 中退）",
     period: "Dec 2017 – Apr 2020",
-    status: "Coursework Completed",
+    status: "Attended (2017–2020)",
     current: false,
     logo: TU,
-    description: "Foundational university engineering curriculum encompassing computer science concepts, engineering mathematics, digital logic, and algorithms.",
-    coursework: ["Computer Science Fundamentals", "Data Structures", "Engineering Mathematics", "Digital Logic"],
+    description:
+      "Studied university engineering fundamentals, mathematics, and computing concepts prior to transitioning to software development.",
+    coursework: ["Engineering Mathematics", "Computing Fundamentals", "Logic & Algorithms"],
   },
 ];
 
 export const servicesData = [
   {
-    icon: <FaFigma style={{ fontSize: "35px", color: "#0055FF" }} />,
-    title: "UI/UX Design",
+    icon: <FaFigma style={{ fontSize: "30px", color: "#0055FF" }} />,
+    title: "UI Implementation",
   },
   {
-    icon: <SiJavascript style={{ fontSize: "35px", color: "#FFD700" }} />,
+    icon: <SiJavascript style={{ fontSize: "30px", color: "#F0DB4F" }} />,
     title: "Web Development",
   },
   {
-    icon: <FaReact style={{ fontSize: "35px", color: "#61DAFB" }} />,
-    title: "App Development",
+    icon: <FaReact style={{ fontSize: "30px", color: "#61DAFB" }} />,
+    title: "Frontend Apps",
   },
   {
-    icon: <FaBug style={{ fontSize: "35px", color: "#2d2d2d" }} />,
-    title: "Bug Fixing",
+    icon: <FaBug style={{ fontSize: "30px", color: "#2d2d2d" }} />,
+    title: "Debugging & Maintenance",
   },
   {
-    icon: <FaNode style={{ fontSize: "35px", color: "#68A063" }} />,
-    title: "Backend Development",
+    icon: <FaNode style={{ fontSize: "30px", color: "#68A063" }} />,
+    title: "Backend APIs",
   },
 ];
 
 export const workData = [
   {
     id: 4,
-    description: "A self-study companion for learning Japanese, covering vocabulary, kanji, and grammar practice in a simple, focused interface.",
+    description:
+      "A Japanese self-study web app covering hiragana, katakana, vocabulary, grammar, kanji quizzes, and JLPT N5–N1 study content with light/dark theme support.",
     title: "学習ガイド",
-    name: "Japanese Study Guide",
-    images: [
-      { url: JAPANESE_STUDY_LOGO },
-    ],
+    name: "Japanese Self-Study Guide",
+    role: "Personal Project",
+    period: "Aug 2026 – Sep 2026",
+    images: [{ url: JAPANESE_STUDY_LOGO }],
     logo: JAPANESE_STUDY_LOGO,
-    languages: ["ReactJS", "React Router", "CSS"],
+    languages: ["React.js", "React Router", "CSS3"],
     demoLink: "https://japanese-self-study-guide.vercel.app/",
-    lang: { name: "ReactJs", icon: "FaReact" }
-  },
-  {
-    id: 2,
-    description: "A Burmese recipe collection app. Browse traditional recipes, view ingredients and instructions, and navigate between recipe pages.",
-    title: "Recipe App",
-    name: "Burmese Recipe App - Recipes & Instructions",
-    images: [
-      { url: RECIPE_LOGO },
-    ],
-    logo: RECIPE_LOGO,
-    languages: ["ReactJS", "MobX", "React Router", "CSS"],
-    demoLink: "https://burmese-recipe-app-iota.vercel.app/",
-    lang: { name: "ReactJs", icon: "FaReact" }
+    githubLink: "https://github.com/tunyarzartoe/japanese-self-study-guide",
+    lang: { name: "ReactJs", icon: "FaReact" },
   },
   {
     id: 3,
-    description: "An AI-powered carbon footprint calculator that estimates emissions from daily activities and highlights ways to reduce impact.",
-    title: "CO2 AI",
-    name: "AI Carbon Calculator - Carbon Footprint Estimator",
-    images: [
-      { url: AI_CARBON_LOGO },
-    ],
+    description:
+      "Japanese carbon footprint tracker and PWA started as a 5-person college team project. Calculates daily CO2 emissions, integrates Open-Meteo weather data, and generates reduction suggestions via Gemini API.",
+    title: "CO2 Compass",
+    name: "AI Carbon Calculator (CO2 Compass)",
+    role: "Team Project (Frontend & AI Logic)",
+    period: "May 2026 – Jul 2026",
+    images: [{ url: AI_CARBON_LOGO }],
     logo: AI_CARBON_LOGO,
-    languages: ["ReactJS", "Next.js", "Tailwind CSS", "AI Integration"],
+    languages: ["HTML5", "CSS3", "JavaScript", "PWA", "Gemini API", "Open-Meteo API"],
     demoLink: "https://ai-carbon-calculator.vercel.app/",
-    lang: { name: "ReactJs", icon: "FaReact" }
+    githubLink: "https://github.com/tunyarzartoe/ai-carbon-calculator",
+    lang: { name: "JavaScript", icon: "FaJs" },
+  },
+  {
+    id: 2,
+    description:
+      "A Burmese traditional recipe collection SPA with category browsing, ingredient lists, and cooking instructions managed with MobX.",
+    title: "Recipe App",
+    name: "Burmese Recipe App",
+    role: "Personal Project",
+    period: "Apr 2023 – May 2023",
+    images: [{ url: RECIPE_LOGO }],
+    logo: RECIPE_LOGO,
+    languages: ["React.js", "MobX", "React Router", "CSS3"],
+    demoLink: "https://burmese-recipe-app-iota.vercel.app/",
+    githubLink: "https://github.com/tunyarzartoe/burmese-recipe-app",
+    lang: { name: "ReactJs", icon: "FaReact" },
   },
   {
     id: 1,
-    description: "J4U is a job portal platform connecting job seekers with companies. Features include job listings, company profiles, job filtering, and user authentication.",
+    description:
+      "Job portal frontend connecting job seekers and companies, featuring multi-criteria filtering, saved jobs, Redux state management, and REST API authentication flows.",
     title: "J4U",
     name: "J4U - Job Portal Platform",
-    images: [
-      { url: J4U_LOGO },
-    ],
+    role: "Personal Project",
+    period: "Oct 2023 – Jan 2024",
+    images: [{ url: J4U_LOGO }],
     logo: J4U_LOGO,
-    languages: ["ReactJS", "Redux", "React Router", "Bootstrap", "MDB UI Kit"],
+    languages: ["React.js", "Redux", "React Router", "Axios", "Bootstrap"],
     demoLink: "https://j4u-frontend.vercel.app/",
-    lang: { name: "ReactJs", icon: "FaReact" }
+    githubLink: "https://github.com/tunyarzartoe/j4u-frontend",
+    lang: { name: "ReactJs", icon: "FaReact" },
   },
   {
     id: 5,
-    description: "An interactive terminal portfolio that mimics macOS, with a live command system, boot animation, draggable windows, and a dock.",
+    description:
+      "An interactive portfolio styled after macOS with draggable windows, a dock, and command-based navigation.",
     title: "Mac Portfolio",
-    name: "Mac Portfolio - Interactive macOS Terminal Portfolio",
-    images: [
-      { url: MAC_PORTFOLIO_LOGO },
-    ],
+    name: "macOS-Style Interactive Portfolio",
+    role: "Personal Project",
+    period: "2024",
+    images: [{ url: MAC_PORTFOLIO_LOGO }],
     logo: MAC_PORTFOLIO_LOGO,
-    languages: ["Next.js 15", "TypeScript", "Tailwind CSS"],
+    languages: ["Next.js", "TypeScript", "Tailwind CSS"],
     demoLink: "https://yarzardevportfolio.vercel.app/",
-    lang: { name: "ReactJs", icon: "FaReact" }
+    githubLink: "https://github.com/tunyarzartoe/mac-portfolio",
+    lang: { name: "Next.js", icon: "SiNextdotjs" },
   },
   {
     id: 6,
-    description: "A full-featured responsive social networking application built with React and Redux, featuring posts, real-time user feeds, author details, comments, and responsive UI.",
+    description:
+      "Responsive social networking web app built with React and Redux, featuring posts, user feeds, author profiles, and comments via REST APIs.",
     title: "Social App",
-    name: "React Social App - Social Media Platform",
-    images: [
-      { url: P5 },
-    ],
+    name: "React Social App",
+    role: "Personal Project",
+    period: "2023",
+    images: [{ url: P5 }],
     logo: SOCIAL_LOGO,
-    languages: ["ReactJS", "Redux", "Bootstrap", "Axios", "REST APIs"],
+    languages: ["React.js", "Redux", "Bootstrap", "Axios", "REST APIs"],
     demoLink: "https://react-social-app-gules.vercel.app",
-    lang: { name: "ReactJs", icon: "FaReact" }
+    githubLink: "https://github.com/tunyarzartoe/ReactSocialApp",
+    lang: { name: "ReactJs", icon: "FaReact" },
   },
-  // Add more projects as needed
 ];

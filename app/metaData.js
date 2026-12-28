@@ -19,28 +19,33 @@ export const useMetadata = () => {
       const { pathname } = router;
       if (pathname === "/") {
         setMetadata({
-          title: "Tun Yar Zar Toe - Software Engineer",
-          description: "Description for the About page",
+          title: "Tun Yar Zar Toe — Software Engineer",
+          description: "Portfolio of Tun Yar Zar Toe, a software engineer based in Tokyo (JLPT N2, Java 3級) experienced in React, Next.js, Java, and C#/.NET.",
         });
       } else if (pathname === "/about") {
         setMetadata({
-          title: "Tun Yar Zar Toe | About",
-          description: "Description for the Contact page",
+          title: "About | Tun Yar Zar Toe",
+          description: "Background, technical skills, and career timeline of Tun Yar Zar Toe in Myanmar and Tokyo, Japan.",
+        });
+      } else if (pathname === "/credentials") {
+        setMetadata({
+          title: "Credentials & Experience | Tun Yar Zar Toe",
+          description: "Verified certifications (JLPT N2, Java Level 3, Gemini Certified Student), work history, and education.",
         });
       } else if (pathname === "/services") {
         setMetadata({
-          title: "Tun Yar Zar Toe | Services",
-          description: "Description for the Contact page",
+          title: "Capabilities | Tun Yar Zar Toe",
+          description: "Full-stack web development, backend API design, and bilingual engineering collaboration.",
         });
       } else if (pathname === "/work") {
         setMetadata({
-          title: "Tun Yar Zar Toe | Work",
-          description: "Description for the Contact page",
+          title: "Work & Projects | Tun Yar Zar Toe",
+          description: "Web applications and software projects built by Tun Yar Zar Toe.",
         });
       } else if (pathname === "/contact") {
         setMetadata({
-          title: "Tun Yar Zar Toe | Contact",
-          description: "Description for the Contact page",
+          title: "Contact | Tun Yar Zar Toe",
+          description: "Contact Tun Yar Zar Toe in Tokyo for software engineering roles and collaborations.",
         });
       } else if (pathname === "/404") {
         setMetadata({
@@ -49,8 +54,8 @@ export const useMetadata = () => {
         });
       } else {
         setMetadata({
-          title: "Tun Yar Zar Toe | Articles ",
-          description: "Default description for your site",
+          title: "Tun Yar Zar Toe | Portfolio",
+          description: "Software engineering portfolio of Tun Yar Zar Toe.",
         });
       }
     };

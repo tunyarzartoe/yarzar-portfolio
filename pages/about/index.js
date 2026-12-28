@@ -2,13 +2,11 @@ import React from "react";
 import Image from "next/image";
 import Head from "next/head";
 import Link from "next/link";
-import { motion } from "framer-motion";
 import { useMetadata } from "@/app/metaData";
 import cvPhoto from "@/public/about_profile.jpeg";
 import Personal from "@/components/Personal";
 import BackToTopButton from "@/components/main/BackToTopButton";
 import {
-  HiSparkles,
   HiLanguage,
   HiAcademicCap,
   HiArrowRight,
@@ -27,9 +25,7 @@ import {
   FaPython,
   FaNodeJs,
   FaHtml5,
-  FaCss3Alt,
   FaGitAlt,
-  FaDocker,
 } from "react-icons/fa";
 import {
   SiNextdotjs,
@@ -37,94 +33,67 @@ import {
   SiTailwindcss,
   SiSpringboot,
   SiMysql,
-  SiPostgresql,
   SiMongodb,
   SiFigma,
   SiRedux,
   SiDotnet,
+  SiFirebase,
 } from "react-icons/si";
-
-/* ─── Skill level → colour mapping ─── */
-const levelColor = {
-  Mastery:     "bg-violet-500/10 text-violet-600 dark:text-violet-400 border-violet-500/20",
-  Advanced:    "bg-blue-500/10 text-blue-600 dark:text-blue-400 border-blue-500/20",
-  Proficient:  "bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border-emerald-500/20",
-  Business:    "bg-rose-500/10 text-rose-600 dark:text-rose-400 border-rose-500/20",
-  Experienced: "bg-amber-500/10 text-amber-600 dark:text-amber-400 border-amber-500/20",
-};
 
 const SKILL_CATEGORIES = [
   {
-    title: "Frontend Engineering",
-    icon: <HiCommandLine />,
-    color: "from-blue-500/10 to-cyan-500/5 border-blue-500/20",
-    iconColor: "text-blue-500",
+    title: "Frontend",
+    icon: <HiCommandLine className="text-slate-600 dark:text-slate-300" />,
     skills: [
-      { name: "React.js",      icon: <FaReact className="text-[#61dafb]" />,                         level: "Advanced" },
-      { name: "Next.js 15",   icon: <SiNextdotjs className="text-slate-900 dark:text-white" />,      level: "Advanced" },
-      { name: "TypeScript",   icon: <SiTypescript className="text-[#3178c6]" />,                     level: "Proficient" },
-      { name: "Tailwind CSS", icon: <SiTailwindcss className="text-[#38bdf8]" />,                    level: "Advanced" },
-      { name: "HTML5 / CSS3", icon: <FaHtml5 className="text-[#e34c26]" />,                         level: "Mastery" },
+      { name: "HTML5 / CSS3", icon: <FaHtml5 className="text-[#e34c26]" /> },
+      { name: "React.js", icon: <FaReact className="text-[#61dafb]" /> },
+      { name: "Next.js", icon: <SiNextdotjs className="text-slate-900 dark:text-white" /> },
+      { name: "TypeScript", icon: <SiTypescript className="text-[#3178c6]" /> },
+      { name: "Tailwind CSS", icon: <SiTailwindcss className="text-[#38bdf8]" /> },
     ],
   },
   {
-    title: "Backend & Systems",
-    icon: <HiCpuChip />,
-    color: "from-violet-500/10 to-purple-500/5 border-violet-500/20",
-    iconColor: "text-violet-500",
+    title: "Backend",
+    icon: <HiCpuChip className="text-slate-600 dark:text-slate-300" />,
     skills: [
-      { name: "Java + Spring Boot", icon: <FaJava className="text-[#007396]" />,         level: "Advanced" },
-      { name: "C# + .NET",          icon: <SiDotnet className="text-[#512bd4]" />,      level: "Proficient" },
-      { name: "Node.js",            icon: <FaNodeJs className="text-[#68a063]" />,        level: "Proficient" },
-      { name: "Python",             icon: <FaPython className="text-[#306998]" />,        level: "Proficient" },
-      { name: "RESTful APIs",       icon: <SiSpringboot className="text-[#6db33f]" />,   level: "Advanced" },
+      { name: "Java", icon: <FaJava className="text-[#007396]" /> },
+      { name: "Spring Boot", icon: <SiSpringboot className="text-[#6db33f]" /> },
+      { name: "C# / ASP.NET Core", icon: <SiDotnet className="text-[#512bd4]" /> },
+      { name: "Node.js", icon: <FaNodeJs className="text-[#68a063]" /> },
+      { name: "Python", icon: <FaPython className="text-[#306998]" /> },
     ],
   },
   {
-    title: "Databases & Cloud",
-    icon: <HiShieldCheck />,
-    color: "from-emerald-500/10 to-teal-500/5 border-emerald-500/20",
-    iconColor: "text-emerald-500",
+    title: "Databases & Tools",
+    icon: <HiShieldCheck className="text-slate-600 dark:text-slate-300" />,
     skills: [
-      { name: "MySQL",      icon: <SiMysql className="text-[#4479a1]" />,      level: "Advanced" },
-      { name: "PostgreSQL", icon: <SiPostgresql className="text-[#336791]" />, level: "Proficient" },
-      { name: "MongoDB",    icon: <SiMongodb className="text-[#47a248]" />,    level: "Proficient" },
-      { name: "Git & GitHub",icon: <FaGitAlt className="text-[#f05032]" />,   level: "Advanced" },
-      { name: "Docker",     icon: <FaDocker className="text-[#2496ed]" />,     level: "Proficient" },
+      { name: "MySQL", icon: <SiMysql className="text-[#4479a1]" /> },
+      { name: "MongoDB", icon: <SiMongodb className="text-[#47a248]" /> },
+      { name: "Firebase", icon: <SiFirebase className="text-[#ffca28]" /> },
+      { name: "Git & GitHub", icon: <FaGitAlt className="text-[#f05032]" /> },
+      { name: "Figma", icon: <SiFigma className="text-[#f24e1e]" /> },
     ],
   },
   {
-    title: "Design & Collaboration",
-    icon: <HiGlobeAlt />,
-    color: "from-amber-500/10 to-orange-500/5 border-amber-500/20",
-    iconColor: "text-amber-500",
+    title: "State & Collaboration",
+    icon: <HiGlobeAlt className="text-slate-600 dark:text-slate-300" />,
     skills: [
-      { name: "Figma Prototyping",    icon: <SiFigma className="text-[#f24e1e]" />,          level: "Advanced" },
-      { name: "JLPT N2 • Bilingual", icon: <HiLanguage className="text-rose-500" />,         level: "Business" },
-      { name: "Agile / Scrum",        icon: <HiSparkles className="text-amber-500" />,        level: "Experienced" },
-      { name: "Redux / State Mgmt",   icon: <SiRedux className="text-[#764abc]" />,           level: "Proficient" },
+      { name: "Redux / MobX", icon: <SiRedux className="text-[#764abc]" /> },
+      { name: "Japanese (JLPT N2)", icon: <HiLanguage className="text-secondary" /> },
+      { name: "English (Technical Reading)", icon: <HiGlobeAlt className="text-slate-500" /> },
+      { name: "Burmese (Native)", icon: <HiGlobeAlt className="text-slate-500" /> },
     ],
   },
 ];
 
 const QUICK_FACTS = [
-  { icon: <HiMapPin />, label: "Location", value: "Tokyo (東大島駅) 🇯🇵" },
-  { icon: <HiBriefcase />, label: "Experience", value: "3+ Years Commercial" },
-  { icon: <HiAcademicCap />, label: "Education", value: "東京ITプログラミング＆会計専門学校" },
+  { icon: <HiMapPin />, label: "Location", value: "Koto-ku, Tokyo (東大島駅)" },
+  { icon: <HiBriefcase />, label: "Work History", value: "Kumo Solutions (1y4m) + OJT" },
+  { icon: <HiAcademicCap />, label: "College", value: "東京ITプログラミング＆会計専門学校" },
   { icon: <HiLanguage />, label: "Japanese", value: "JLPT N2 Certified" },
-  { icon: <HiCheckBadge />, label: "Certifications", value: "Java 3級 • Gemini 認定" },
-  { icon: <HiGlobeAlt />, label: "Languages", value: "JP · EN · Burmese" },
+  { icon: <HiCheckBadge />, label: "IT Certs", value: "Java 3級 · Gemini 認定学生" },
+  { icon: <HiGlobeAlt />, label: "Languages", value: "MY · JA · EN" },
 ];
-
-/* ─── fade-up variant reused across sections ─── */
-const fadeUp = {
-  hidden: { opacity: 0, y: 22 },
-  show: (i = 0) => ({
-    opacity: 1,
-    y: 0,
-    transition: { duration: 0.5, delay: i * 0.06, ease: "easeOut" },
-  }),
-};
 
 const About = () => {
   const metadata = useMetadata();
@@ -132,33 +101,23 @@ const About = () => {
   return (
     <>
       <Head>
-        <title>About | Tun Yar Zar Toe</title>
+        <title>{metadata.title || "About | Tun Yar Zar Toe"}</title>
+        {metadata.description && <meta name="description" content={metadata.description} />}
         {metadata.icon && <link rel="icon" href={metadata.icon.src} />}
       </Head>
 
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 py-8 sm:py-12 space-y-20">
-
-        {/* ═══════════════════════════════════════════════════════
-            HERO — SPLIT LAYOUT: photo left · bio right
-        ════════════════════════════════════════════════════════ */}
-        <section className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
-
-          {/* Photo column */}
-          <motion.div
-            initial={{ opacity: 0, x: -20 }}
-            animate={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.6 }}
-            className="lg:col-span-4 lg:sticky lg:top-24"
-          >
-            {/* Photo card */}
-            <div className="relative rounded-3xl overflow-hidden bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-xl group">
-              {/* Photo Container - Completely clear, no blur overlay, no dark tint */}
+      <div className="max-w-5xl mx-auto px-4 sm:px-6 py-10 sm:py-14 space-y-16">
+        {/* HERO — SPLIT LAYOUT */}
+        <section className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+          {/* Left: Photo & Quick Facts */}
+          <div className="lg:col-span-4 lg:sticky lg:top-24">
+            <div className="rounded-xl overflow-hidden bg-white dark:bg-slate-900/60 border border-slate-200 dark:border-slate-800">
               <div className="relative w-full aspect-[3/4] overflow-hidden bg-slate-100 dark:bg-slate-800">
                 <Image
                   src={cvPhoto}
-                  alt="Tun Yar Zar Toe - CV Photo"
+                  alt="Tun Yar Zar Toe - Profile Photo"
                   fill
-                  sizes="(max-width: 1024px) 100vw, 380px"
+                  sizes="(max-width: 1024px) 100vw, 340px"
                   className="object-cover object-top"
                   priority
                   unoptimized={true}
@@ -166,258 +125,191 @@ const About = () => {
                 />
               </div>
 
-              {/* Identity text - clean layout below photo without covering or blurring it */}
-              <div className="p-4 bg-slate-50/70 dark:bg-slate-800/50 border-b border-slate-100 dark:border-slate-800">
-                <p className="text-slate-900 dark:text-white font-black text-lg leading-tight">
+              <div className="p-4 border-b border-slate-200 dark:border-slate-800">
+                <p className="text-slate-900 dark:text-white font-bold text-lg">
                   Tun Yar Zar Toe
                 </p>
-                <p className="text-secondary text-xs font-mono font-semibold mt-1">
-                  トウンヤーザートー
+                <p className="text-slate-500 dark:text-slate-400 text-xs font-mono mt-0.5">
+                  トウンヤーザートー · Born Apr 2001
                 </p>
-                <div className="flex flex-wrap items-center gap-1.5 mt-2.5">
-                  <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/20">
-                    <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
-                    Open to Work
-                  </span>
-                  <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-bold bg-slate-100 dark:bg-slate-700/60 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700">
-                    Full-Stack Engineer
-                  </span>
-                </div>
               </div>
 
-              {/* Quick facts strip */}
-              <div className="divide-y divide-slate-100 dark:divide-slate-800">
+              <div className="divide-y divide-slate-200 dark:divide-slate-800">
                 {QUICK_FACTS.map((fact, i) => (
-                  <div key={i} className="flex items-center justify-between px-4 py-2.5 text-xs">
-                    <span className="flex items-center gap-2 text-slate-500 dark:text-slate-400 font-medium">
+                  <div key={i} className="flex items-center justify-between px-4 py-2.5 text-xs gap-2">
+                    <span className="flex items-center gap-2 text-slate-500 dark:text-slate-400">
                       <span className="text-secondary">{fact.icon}</span>
                       {fact.label}
                     </span>
-                    <span className="font-semibold text-slate-800 dark:text-slate-200 text-right max-w-[55%] truncate">
+                    <span className="font-medium text-slate-800 dark:text-slate-200 text-right truncate">
                       {fact.value}
                     </span>
                   </div>
                 ))}
               </div>
 
-              {/* Download CV */}
-              <div className="p-3 border-t border-slate-100 dark:border-slate-800">
+              <div className="p-3 border-t border-slate-200 dark:border-slate-800">
                 <a
                   href="/TUNYARZARTOE-(履歴書).pdf"
                   download="履歴書＿トウンヤーザートー.pdf"
-                  className="flex items-center justify-center gap-2 w-full py-2.5 rounded-2xl text-xs font-bold text-white bg-gradient-to-r from-red-600 to-rose-600 hover:from-red-500 hover:to-rose-500 shadow shadow-rose-500/20 transition-all"
+                  className="flex items-center justify-center w-full py-2.5 rounded-lg text-xs font-semibold text-white bg-secondary hover:bg-red-700 transition-colors"
                 >
-                  Download CV / 履歴書
+                  Download 履歴書 (CV) PDF
                 </a>
               </div>
             </div>
-          </motion.div>
+          </div>
 
-          {/* Bio column */}
-          <motion.div
-            initial={{ opacity: 0, x: 20 }}
-            animate={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.6, delay: 0.1 }}
-            className="lg:col-span-8 space-y-8"
-          >
-            {/* Section tag */}
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-rose-500/10 border border-rose-500/20 text-rose-600 dark:text-rose-400 text-xs font-bold tracking-wide">
-              <HiSparkles />
-              About Me & My Journey
-            </div>
-
-            <div className="space-y-3">
-              <h1 className="text-3xl sm:text-5xl font-black text-slate-900 dark:text-white tracking-tight leading-tight">
-                Building Scalable,{" "}
-                <span className="text-transparent bg-clip-text bg-gradient-to-r from-red-600 via-rose-500 to-amber-500">
-                  High-Performance
-                </span>{" "}
-                Software.
+          {/* Right: Biography */}
+          <div className="lg:col-span-8 space-y-6">
+            <div className="space-y-2">
+              <p className="text-xs font-semibold text-secondary uppercase tracking-wider">
+                About
+              </p>
+              <h1 className="text-3xl sm:text-4xl font-bold text-slate-900 dark:text-white tracking-tight">
+                Background &amp; Engineering Journey
               </h1>
-              <p className="text-slate-500 dark:text-slate-400 text-sm font-mono">
-                Full-Stack Engineer · Tokyo, Japan 🇯🇵 · JLPT N2
+              <p className="text-sm font-mono text-slate-500 dark:text-slate-400">
+                Tokyo, Japan · JLPT N2 · Software Engineering Student
               </p>
             </div>
 
-            <div className="space-y-4 text-slate-600 dark:text-slate-300 text-base sm:text-lg leading-relaxed">
+            <div className="space-y-4 text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed">
               <p>
-                I&apos;m <strong className="text-slate-900 dark:text-white">Tun Yar Zar Toe</strong>, a passionate software
-                engineer with over <strong className="text-slate-900 dark:text-white">3+ years</strong> of hands-on
-                commercial experience building dynamic web applications and scalable backend systems.
+                I&apos;m <strong className="text-slate-900 dark:text-white">Tun Yar Zar Toe</strong>, a software
+                developer from Myanmar currently studying in Tokyo, Japan. After studying engineering at
+                Mandalay Technological University (2017–2020), I transitioned into software development
+                through Java Web Development training and OJT at Host Myanmar.
               </p>
               <p>
-                My career spans commercial web applications at{" "}
-                <strong className="text-slate-900 dark:text-white">Kumo Solutions</strong> and enterprise energy analytics
-                dashboards at <strong className="text-slate-900 dark:text-white">Evercomm Singapore</strong>. I specialise in
-                combining modern frontend (React, Next.js, Tailwind) with robust backend engines (Java Spring Boot,
-                Node.js) and relational databases (MySQL, PostgreSQL).
+                From June 2023 to September 2024, I worked as a Junior Software Developer at{" "}
+                <strong className="text-slate-900 dark:text-white">Kumo Solutions Co. Ltd</strong>, where I
+                built React.js interfaces, worked with Redux and Node.js/MongoDB, and contributed to client
+                projects including <strong className="text-slate-900 dark:text-white">Evercomm Singapore</strong>{" "}
+                and <strong className="text-slate-900 dark:text-white">CO2 Connect</strong>. Before that, I also
+                worked as technical staff at YSK Japanese Language School.
               </p>
               <p>
-                Currently based in <strong className="text-slate-900 dark:text-white">Tokyo, Japan</strong>, enrolled at{" "}
-                <strong className="text-slate-900 dark:text-white">東京ITプログラミング＆会計専門学校</strong> and holding{" "}
-                <strong className="text-slate-900 dark:text-white">JLPT N2</strong> — fully capable of working in
-                bilingual Japanese-English engineering environments.
+                I moved to Tokyo in October 2024, graduated from Tokyo Asahi Academy Japanese Language School
+                in March 2026 (passing <strong className="text-slate-900 dark:text-white">JLPT N2</strong> in
+                December 2025), and entered{" "}
+                <strong className="text-slate-900 dark:text-white">Tokyo IT Programming &amp; Accounting College</strong>{" "}
+                in April 2026. Outside of classes, I build full-stack web apps, practice C# / ASP.NET Core,
+                and passed the Certify Java Programming Test Level 3 in November 2026.
               </p>
             </div>
 
-            {/* Highlight chips */}
-            <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
+            {/* Fact Grid */}
+            <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 pt-2">
               {[
-                { label: "3+ Years", sub: "Commercial XP" },
-                { label: "JLPT N2", sub: "Business Japanese" },
-                { label: "6+ Projects", sub: "Shipped to Production" },
-                { label: "Full-Stack", sub: "React + Spring Boot" },
-                { label: "Tokyo Based", sub: "23区 Ready" },
-                { label: "Bilingual", sub: "JP · EN · Burmese" },
-              ].map((chip, i) => (
-                <div key={i} className="p-3 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm space-y-0.5 hover:border-secondary/40 transition-colors">
-                  <div className="text-sm font-black text-slate-900 dark:text-white">{chip.label}</div>
-                  <div className="text-[11px] text-slate-500 dark:text-slate-400 font-medium">{chip.sub}</div>
+                { label: "1 yr 4 mos", sub: "Kumo Solutions (Evercomm SG)" },
+                { label: "4 mos", sub: "Host Myanmar Java OJT" },
+                { label: "8 mos", sub: "YSK Technical Staff" },
+                { label: "JLPT N2", sub: "Passed Dec 2025" },
+                { label: "Java 3級", sub: "Passed Nov 2026" },
+                { label: "Mar 2028", sub: "Expected Graduation" },
+              ].map((item, i) => (
+                <div
+                  key={i}
+                  className="p-3.5 rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/60 dark:bg-slate-900/40"
+                >
+                  <div className="text-sm font-bold text-slate-900 dark:text-white">{item.label}</div>
+                  <div className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">{item.sub}</div>
                 </div>
               ))}
             </div>
 
-            {/* CTA buttons */}
-            <div className="flex flex-wrap gap-3 pt-1">
+            <div className="flex flex-wrap gap-3 pt-2">
               <Link
                 href="/credentials"
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-full text-white font-bold text-sm bg-gradient-to-r from-red-600 to-rose-600 hover:from-red-500 hover:to-rose-500 shadow shadow-rose-500/25 hover:-translate-y-px transition-all"
+                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg text-white font-semibold text-sm bg-secondary hover:bg-red-700 transition-colors"
               >
                 <HiAcademicCap />
-                View Credentials
+                <span>View Credentials &amp; Resume</span>
                 <HiArrowRight className="text-xs" />
               </Link>
               <Link
                 href="/contact"
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-full text-slate-800 dark:text-slate-200 font-bold text-sm bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 hover:border-secondary/50 hover:-translate-y-px transition-all shadow-sm"
+                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg text-slate-800 dark:text-slate-200 font-semibold text-sm bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors"
               >
                 <HiEnvelope className="text-secondary" />
-                Let&apos;s Connect
+                <span>Contact</span>
               </Link>
             </div>
-          </motion.div>
+          </div>
         </section>
 
-        {/* ═══════════════════════════════════════════════════════
-            TECHNICAL SKILL MATRIX — bento card grid
-        ════════════════════════════════════════════════════════ */}
-        <section className="space-y-8">
-          <motion.div
-            variants={fadeUp}
-            initial="hidden"
-            whileInView="show"
-            viewport={{ once: true }}
-            className="text-center space-y-2 max-w-xl mx-auto"
-          >
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-500/10 border border-blue-500/20 text-blue-600 dark:text-blue-400 text-xs font-bold tracking-wide">
-              <HiCpuChip />
-              Technical Expertise
-            </div>
-            <h2 className="text-2xl sm:text-4xl font-black text-slate-900 dark:text-white tracking-tight">
-              Skill Matrix
+        {/* SKILLS */}
+        <section className="space-y-6">
+          <div className="border-b border-slate-200 dark:border-slate-800 pb-4">
+            <h2 className="text-2xl font-bold text-slate-900 dark:text-white">
+              Technical Skills
             </h2>
-            <p className="text-sm text-slate-500 dark:text-slate-400">
-              Core technologies I use in production — battle-tested across commercial projects.
+            <p className="text-sm text-slate-500 dark:text-slate-400 mt-1">
+              Technologies used in professional work, college coursework, and personal projects.
             </p>
-          </motion.div>
+          </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
-            {SKILL_CATEGORIES.map((cat, catIdx) => (
-              <motion.div
-                key={catIdx}
-                custom={catIdx}
-                variants={fadeUp}
-                initial="hidden"
-                whileInView="show"
-                viewport={{ once: true }}
-                className={`rounded-3xl bg-gradient-to-br ${cat.color} bg-white dark:bg-slate-900 border p-6 space-y-4 shadow-sm hover:shadow-md transition-all duration-300`}
+            {SKILL_CATEGORIES.map((cat) => (
+              <div
+                key={cat.title}
+                className="rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/40 p-5 space-y-4"
               >
-                {/* Category header */}
-                <div className="flex items-center gap-2.5">
-                  <div className={`w-9 h-9 rounded-xl flex items-center justify-center text-lg ${cat.iconColor} bg-white dark:bg-slate-800 shadow-sm border border-slate-100 dark:border-slate-700`}>
-                    {cat.icon}
-                  </div>
-                  <h3 className="text-sm font-black text-slate-900 dark:text-white tracking-tight">
+                <div className="flex items-center gap-2.5 border-b border-slate-100 dark:border-slate-800 pb-3">
+                  <span className="text-lg">{cat.icon}</span>
+                  <h3 className="text-sm font-bold text-slate-900 dark:text-white">
                     {cat.title}
                   </h3>
                 </div>
 
-                {/* Skills list */}
-                <div className="space-y-2">
-                  {cat.skills.map((skill, sIdx) => (
-                    <div
-                      key={sIdx}
-                      className="flex items-center justify-between px-3 py-2 rounded-xl bg-white/70 dark:bg-slate-800/60 border border-slate-100 dark:border-slate-700/60 hover:border-slate-300 dark:hover:border-slate-600 transition-colors group"
+                <div className="flex flex-wrap gap-2">
+                  {cat.skills.map((skill) => (
+                    <span
+                      key={skill.name}
+                      className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700 text-slate-800 dark:text-slate-200"
                     >
-                      <div className="flex items-center gap-2.5">
-                        <span className="text-lg group-hover:scale-110 transition-transform">{skill.icon}</span>
-                        <span className="text-sm font-semibold text-slate-800 dark:text-slate-200">{skill.name}</span>
-                      </div>
-                      <span className={`text-[10px] font-bold px-2 py-0.5 rounded-full border ${levelColor[skill.level] ?? "bg-slate-100 text-slate-600 border-slate-200"}`}>
-                        {skill.level}
-                      </span>
-                    </div>
+                      <span className="text-base">{skill.icon}</span>
+                      <span>{skill.name}</span>
+                    </span>
                   ))}
                 </div>
-              </motion.div>
+              </div>
             ))}
           </div>
         </section>
 
-        {/* ═══════════════════════════════════════════════════════
-            PERSONAL OVERVIEW (existing Personal component)
-        ════════════════════════════════════════════════════════ */}
+        {/* INTERACTIVE TIMELINE */}
         <section>
-          <motion.div
-            variants={fadeUp}
-            initial="hidden"
-            whileInView="show"
-            viewport={{ once: true }}
-          >
-            <Personal />
-          </motion.div>
+          <Personal />
         </section>
 
-        {/* ═══════════════════════════════════════════════════════
-            CTA BANNER
-        ════════════════════════════════════════════════════════ */}
-        <motion.section
-          variants={fadeUp}
-          initial="hidden"
-          whileInView="show"
-          viewport={{ once: true }}
-          className="relative rounded-3xl overflow-hidden"
-        >
-          <div className="bg-gradient-to-br from-slate-900 via-[#0d1120] to-slate-950 dark:from-slate-900 dark:via-[#0d1120] dark:to-slate-950 border border-slate-800/80 shadow-2xl px-6 sm:px-12 py-10 sm:py-14 text-center space-y-5">
-            <div className="absolute top-0 left-1/2 -translate-x-1/2 w-96 h-40 bg-rose-600/15 rounded-full blur-3xl pointer-events-none" />
-            <div className="relative">
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-rose-500/15 border border-rose-500/25 text-rose-400 text-xs font-bold mb-4">
-                🇯🇵 採用担当者様へ
-              </div>
-              <h3 className="text-2xl sm:text-4xl font-black text-white leading-tight">
-                Ready to join your team in Tokyo.
-              </h3>
-              <p className="text-slate-400 text-sm sm:text-base mt-3 max-w-lg mx-auto leading-relaxed">
-                JLPT N2 · 3+ years commercial experience · Full-Stack (React + Spring Boot) · 即戦力・正社員希望
-              </p>
-              <div className="flex flex-wrap items-center justify-center gap-3 mt-7">
-                <Link
-                  href="/contact"
-                  className="px-8 py-3 rounded-full text-white font-bold text-sm bg-gradient-to-r from-red-600 to-rose-600 hover:from-red-500 hover:to-rose-500 shadow-lg shadow-rose-500/25 hover:-translate-y-0.5 transition-all"
-                >
-                  Get in Touch
-                </Link>
-                <a
-                  href="/TUNYARZARTOE-(履歴書).pdf"
-                  download="履歴書＿トウンヤーザートー.pdf"
-                  className="px-8 py-3 rounded-full text-slate-200 font-bold text-sm bg-white/10 hover:bg-white/15 border border-white/20 transition-all"
-                >
-                  Download 履歴書 PDF
-                </a>
-              </div>
-            </div>
+        {/* CTA */}
+        <section className="rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-900/50 p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div>
+            <h3 className="text-xl font-bold text-slate-900 dark:text-white">
+              Looking for a junior full-stack engineer in Tokyo?
+            </h3>
+            <p className="text-sm text-slate-600 dark:text-slate-300 mt-1">
+              JLPT N2 · Java Level 3 · React / Next.js / Java / C# · Available for internships and full-time roles.
+            </p>
           </div>
-        </motion.section>
+          <div className="flex flex-wrap gap-3 flex-shrink-0">
+            <Link
+              href="/contact"
+              className="px-5 py-2.5 rounded-lg text-sm font-semibold text-white bg-secondary hover:bg-red-700 transition-colors"
+            >
+              Get in Touch
+            </Link>
+            <a
+              href="/TUNYARZARTOE-(履歴書).pdf"
+              download="履歴書＿トウンヤーザートー.pdf"
+              className="px-5 py-2.5 rounded-lg text-sm font-semibold border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-800 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors"
+            >
+              Download 履歴書
+            </a>
+          </div>
+        </section>
       </div>
 
       <BackToTopButton />
