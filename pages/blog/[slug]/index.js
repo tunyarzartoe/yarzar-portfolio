@@ -345,7 +345,7 @@ const BlogPostDetail = ({ post }) => {
         {relatedPosts.length > 0 && (
           <div className="mt-16">
             <h3 className="text-lg font-black text-slate-900 dark:text-white mb-6 flex items-center gap-2">
-              <HiSparkles className="text-rose-500" />
+              {/* <HiSparkles className="text-rose-500" /> */}
               Related Articles
             </h3>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">

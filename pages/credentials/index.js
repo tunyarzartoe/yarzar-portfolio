@@ -57,7 +57,7 @@ const CredentialsPage = () => {
           className="text-center max-w-3xl mx-auto mb-12"
         >
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-red-500/10 dark:bg-rose-500/15 border border-red-500/20 text-red-600 dark:text-rose-400 text-xs sm:text-sm font-semibold mb-4">
-            <HiSparkles className="animate-spin-slow" />
+            {/* <HiSparkles className="animate-spin-slow" /> */}
             <span>Verified Credentials & Career Track</span>
           </div>
 
@@ -614,7 +614,7 @@ const CredentialsPage = () => {
                 {/* 自己PR 詳細 */}
                 <div className="p-6 sm:p-8 rounded-3xl bg-white/80 dark:bg-slate-900/80 border border-slate-200/80 dark:border-slate-800/80 shadow-md space-y-4">
                   <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-rose-50 dark:bg-rose-950/50 text-rose-600 dark:text-rose-400 border border-rose-200 dark:border-rose-900/50">
-                    <HiSparkles />
+                     {/* <HiSparkles /> */}
                     自己PR（自己アピール詳細）
                   </div>
                   <h3 className="text-lg sm:text-xl font-black text-slate-900 dark:text-white leading-snug">
@@ -703,7 +703,7 @@ const CredentialsPage = () => {
           <div className="flex flex-col sm:flex-row items-center justify-between gap-6 p-8 sm:p-10 text-center sm:text-left">
             <div className="flex-1">
               <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-red-100 dark:bg-red-500/10 border border-red-200 dark:border-red-500/20 text-red-700 dark:text-red-300 text-[10px] sm:text-xs font-bold uppercase tracking-[0.18em] mb-3">
-                <HiSparkles className="text-sm" />
+                {/* <HiSparkles className="text-sm" /> */}
                 Collaboration
               </div>
               <h3 className="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white mb-2">

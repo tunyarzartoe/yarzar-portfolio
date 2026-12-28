@@ -332,7 +332,7 @@ const GlobalSearch = () => {
             >
               {!terms.length && (
                 <p className="px-3 pt-2 pb-1 text-xs font-semibold text-gray-400 dark:text-gray-500 flex items-center gap-1.5">
-                  <HiSparkles className="text-rose-500" />
+                  {/* <HiSparkles className="text-rose-500" /> */}
                   Suggested
                 </p>
               )}

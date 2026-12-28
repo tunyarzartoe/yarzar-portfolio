@@ -131,7 +131,7 @@ const Home = () => {
               {/* Top Badges Bar: Available for hire + JLPT N2 Badge */}
               <div className="flex flex-wrap items-center gap-2 mb-6">
                 <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-500/10 dark:bg-emerald-500/15 border border-emerald-500/25 text-emerald-700 dark:text-emerald-400 text-xs sm:text-sm font-semibold shadow-sm">
-                  <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
+                  {/* <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" /> */}
                   <span>Available for Engineering Roles in Tokyo</span>
                 </div>
                 <div className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-slate-900/5 dark:bg-white/5 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300 text-xs font-semibold">
@@ -244,7 +244,7 @@ const Home = () => {
                     </p>
                     <div className="flex flex-wrap gap-1.5 mt-3">
                       <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-bold bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/25">
-                        <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 dark:bg-emerald-400" />
+                        {/* <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 dark:bg-emerald-400" /> */}
                         Open to Work
                       </span>
                       <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-bold bg-slate-100 dark:bg-slate-700/60 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700">
@@ -332,7 +332,8 @@ const Home = () => {
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-slate-200 dark:border-slate-800 pb-4">
             <div>
               <div className="inline-flex items-center gap-1.5 text-xs font-bold text-secondary uppercase tracking-widest mb-1">
-                <HiSparkles /> Portfolio Preview
+                 {/* <HiSparkles /> */}
+                 Portfolio Preview
               </div>
               <h2 className="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white">
                 Featured Engineering Projects

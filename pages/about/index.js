@@ -176,7 +176,7 @@ const About = () => {
                 </p>
                 <div className="flex flex-wrap items-center gap-1.5 mt-2.5">
                   <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/20">
-                    <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
+                    {/* <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" /> */}
                     Open to Work
                   </span>
                   <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-bold bg-slate-100 dark:bg-slate-700/60 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700">
@@ -222,7 +222,7 @@ const About = () => {
           >
             {/* Section tag */}
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-rose-500/10 border border-rose-500/20 text-rose-600 dark:text-rose-400 text-xs font-bold tracking-wide">
-              <HiSparkles />
+               {/* <HiSparkles /> */}
               About Me & My Journey
             </div>
 

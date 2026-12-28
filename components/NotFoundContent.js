@@ -87,7 +87,7 @@ export default function NotFoundContent() {
       >
         {/* Badge */}
         <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-rose-500/10 dark:bg-rose-500/15 border border-rose-500/20 text-rose-600 dark:text-rose-400 text-xs sm:text-sm font-semibold mb-6">
-          <HiSparkles className="animate-spin-slow text-sm" />
+          {/* <HiSparkles className="animate-spin-slow text-sm" /> */}
           <span>404 Error • Lost in Cyberspace</span>
           <span className="hidden sm:inline text-rose-400/60 dark:text-rose-400/40">|</span>
           <span className="hidden sm:inline">ページが見つかりません</span>

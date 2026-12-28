@@ -67,7 +67,7 @@ const Work = () => {
             variants={itemVariants}
             className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-red-500/10 dark:bg-rose-500/15 border border-red-500/20 text-red-600 dark:text-rose-400 text-xs sm:text-sm font-semibold mb-4"
           >
-            <HiSparkles className="animate-spin-slow" />
+            {/* <HiSparkles className="animate-spin-slow" /> */}
             <span>Featured Works & Applications</span>
           </motion.div>
 

@@ -78,7 +78,7 @@ const Contact = () => {
           className="text-center max-w-2xl mx-auto mb-12"
         >
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-red-500/10 dark:bg-rose-500/15 border border-red-500/20 text-red-600 dark:text-rose-400 text-xs sm:text-sm font-semibold mb-4">
-            <HiSparkles className="animate-spin-slow" />
+            {/* <HiSparkles className="animate-spin-slow" /> */}
             <span>Get in Touch</span>
           </div>
 

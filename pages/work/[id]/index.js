@@ -78,7 +78,7 @@ const ProjectDetail = ({ project }) => {
               )}
               <div>
                 <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-bold bg-red-500/10 dark:bg-rose-500/15 text-rose-600 dark:text-rose-400 border border-red-500/20 mb-2">
-                  <HiSparkles className="animate-spin-slow text-xs" />
+                  {/* <HiSparkles className="animate-spin-slow text-xs" /> */}
                   <span>Featured Case Study</span>
                 </div>
                 <h1 className="text-2xl sm:text-4xl font-black text-slate-900 dark:text-white">

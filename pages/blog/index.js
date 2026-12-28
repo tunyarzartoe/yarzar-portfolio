@@ -40,7 +40,7 @@ const CATEGORIES = [
   { id: "Java", label: "Java", icon: <FaJava /> },
   { id: "Node.js", label: "Node.js", icon: <FaNodeJs /> },
   { id: "Japanese", label: "Japanese", icon: <HiGlobeAlt /> },
-  { id: "CSS", label: "CSS / UI", icon: <HiSparkles /> },
+  { id: "CSS", label: "CSS / UI", icon:  {/* <HiSparkles /> */} },
   { id: "DevOps", label: "DevOps", icon: <HiCpuChip /> },
 ];
 
@@ -145,7 +145,7 @@ const BlogCard = ({ post, index, featured = false }) => (
           </span>
           {featured && (
             <span className="ml-auto flex items-center gap-1 px-2.5 py-1 rounded-full bg-rose-100 text-rose-600 dark:bg-rose-900/40 dark:text-rose-400 font-semibold text-xs">
-              <HiSparkles className="text-sm" />
+              {/* <HiSparkles className="text-sm" /> */}
               Featured
             </span>
           )}
@@ -323,7 +323,7 @@ const BlogPage = () => {
               {featured.length > 0 && (
                 <div className="mb-8">
                   <h2 className="text-xs font-bold uppercase tracking-widest text-rose-500 dark:text-rose-400 mb-4 flex items-center gap-2">
-                    <HiSparkles /> Featured
+                     {/* <HiSparkles /> */} Featured
                   </h2>
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
                     {featured.map((post, i) => (

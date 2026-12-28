@@ -16,10 +16,10 @@ function Sidebar() {
 
   return (
     <nav
-      className="fixed bottom-3 sm:bottom-4 left-1/2 -translate-x-1/2 xl:left-auto xl:translate-x-0 xl:bottom-auto xl:top-1/2 xl:-translate-y-1/2 xl:right-6 z-50 flex md:hidden xl:flex justify-center pointer-events-none w-auto max-w-[calc(100vw-24px)]"
+      className="fixed bottom-3 sm:bottom-4 left-1/2 -translate-x-1/2 z-50 flex md:hidden justify-center pointer-events-none w-auto max-w-[calc(100vw-24px)]"
       aria-label="Navigation dock"
     >
-      <ul className="pointer-events-auto flex items-center xl:flex-col justify-around gap-1 sm:gap-2 px-2.5 sm:px-3 py-1.5 sm:py-2 xl:p-3 rounded-2xl xl:rounded-full bg-gradient-to-r xl:bg-gradient-to-b from-white/95 via-slate-50/90 to-white/95 dark:from-slate-900/95 dark:via-[#0f172a]/90 dark:to-slate-950/95 backdrop-blur-xl border border-slate-200/80 dark:border-slate-800/80 shadow-xl shadow-slate-300/40 dark:shadow-2xl dark:shadow-black/70 transition-all duration-300">
+      <ul className="pointer-events-auto flex items-center justify-around gap-1 sm:gap-2 px-2.5 sm:px-3 py-1.5 sm:py-2 rounded-2xl bg-gradient-to-br from-white/65 via-white/35 to-slate-100/45 dark:from-slate-800/65 dark:via-slate-900/45 dark:to-slate-950/60 backdrop-blur-2xl backdrop-saturate-150 border border-white/70 dark:border-white/10 shadow-[0_8px_32px_rgba(15,23,42,0.16),inset_0_1px_0_rgba(255,255,255,0.7)] dark:shadow-[0_8px_32px_rgba(0,0,0,0.45),inset_0_1px_0_rgba(255,255,255,0.12)] transition-all duration-300">
         {sidebarData?.map((link, index) => {
           const isActive = isLinkActive(link.path);
 
@@ -34,12 +34,6 @@ function Sidebar() {
                 }`}
                 aria-label={link.name}
               >
-                {/* Desktop Tooltip on large screens */}
-                <div className="absolute right-14 bg-gradient-to-r from-slate-900 to-slate-950 dark:from-white dark:to-slate-100 text-white dark:text-slate-900 text-xs font-bold px-2.5 py-1 rounded-lg shadow-lg pointer-events-none whitespace-nowrap capitalize hidden xl:group-hover:flex items-center transition-all duration-200">
-                  <span>{link.name}</span>
-                  <div className="border-solid border-l-slate-900 dark:border-l-white border-l-4 border-y-transparent border-y-4 border-r-0 absolute -right-1 top-1/2 -translate-y-1/2" />
-                </div>
-
                 <div className="flex items-center justify-center">{link.icon}</div>
               </Link>
             </li>
